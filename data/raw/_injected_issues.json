@@ -1,0 +1,16 @@
+{
+  "duplicate_rows_total": 30,
+  "missing_values": {
+    "customers.region": 15,
+    "products.unit_price": 5,
+    "order_items.discount_pct": 20,
+    "returns.refund_status": 10
+  },
+  "inconsistent_category_rows": 40,
+  "invalid_quantity_rows": 8,
+  "invalid_date_rows": {
+    "orders.order_date": 6,
+    "returns.return_date": 4
+  },
+  "orphan_returns": 15
+}
