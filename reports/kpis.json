@@ -1,0 +1,307 @@
+{
+  "total_orders": 4994,
+  "total_order_lines": 7539,
+  "total_gross_sales": 17458217.94,
+  "total_refund_amount": 1094361.32,
+  "net_sales": 16363856.62,
+  "returned_lines": 646,
+  "returned_orders": 627,
+  "return_rate_lines_pct": 8.57,
+  "return_rate_orders_pct": 12.56,
+  "refund_pct_of_sales": 6.27,
+  "avg_days_order_to_return": 10.72,
+  "orphan_returns_count": 15,
+  "top_5_return_reasons": [
+    {
+      "return_reason": "Size/Fit issue",
+      "return_count": 162,
+      "refund_amount": 245956.44,
+      "share_pct": 25.08
+    },
+    {
+      "return_reason": "Quality not as expected",
+      "return_count": 119,
+      "refund_amount": 162357.14,
+      "share_pct": 18.42
+    },
+    {
+      "return_reason": "Changed mind",
+      "return_count": 94,
+      "refund_amount": 127234.21,
+      "share_pct": 14.55
+    },
+    {
+      "return_reason": "Defective/Damaged",
+      "return_count": 90,
+      "refund_amount": 173635.74,
+      "share_pct": 13.93
+    },
+    {
+      "return_reason": "Late delivery",
+      "return_count": 64,
+      "refund_amount": 145513.86,
+      "share_pct": 9.91
+    }
+  ],
+  "top_5_products_by_return_rate_min20_lines": [
+    {
+      "product_id": "P026",
+      "product_name": "ModaWear Fashion Model 06",
+      "category": "Fashion",
+      "order_lines": 58,
+      "returned_lines": 14,
+      "refund_amount": 10407.25,
+      "return_rate_pct": 24.14
+    },
+    {
+      "product_id": "P105",
+      "product_name": "UrbanSole Footwear Model 05",
+      "category": "Footwear",
+      "order_lines": 64,
+      "returned_lines": 15,
+      "refund_amount": 16558.76,
+      "return_rate_pct": 23.44
+    },
+    {
+      "product_id": "P113",
+      "product_name": "UrbanSole Footwear Model 13",
+      "category": "Footwear",
+      "order_lines": 56,
+      "returned_lines": 12,
+      "refund_amount": 12560.13,
+      "return_rate_pct": 21.43
+    },
+    {
+      "product_id": "P109",
+      "product_name": "UrbanSole Footwear Model 09",
+      "category": "Footwear",
+      "order_lines": 72,
+      "returned_lines": 15,
+      "refund_amount": 26146.49,
+      "return_rate_pct": 20.83
+    },
+    {
+      "product_id": "P116",
+      "product_name": "StepUp Footwear Model 16",
+      "category": "Footwear",
+      "order_lines": 35,
+      "returned_lines": 7,
+      "refund_amount": 18133.65,
+      "return_rate_pct": 20.0
+    }
+  ],
+  "return_rate_by_category": [
+    {
+      "category": "Footwear",
+      "order_lines": 1241,
+      "gross_sales": 2716482.1,
+      "returned_lines": 160,
+      "refund_amount": 247392.74,
+      "return_rate_pct": 12.89
+    },
+    {
+      "category": "Fashion",
+      "order_lines": 1243,
+      "gross_sales": 2702502.49,
+      "returned_lines": 147,
+      "refund_amount": 204289.93,
+      "return_rate_pct": 11.83
+    },
+    {
+      "category": "Sports & Fitness",
+      "order_lines": 1308,
+      "gross_sales": 3453599.03,
+      "returned_lines": 104,
+      "refund_amount": 191341.33,
+      "return_rate_pct": 7.95
+    },
+    {
+      "category": "Electronics",
+      "order_lines": 1217,
+      "gross_sales": 4368449.95,
+      "returned_lines": 91,
+      "refund_amount": 265509.31,
+      "return_rate_pct": 7.48
+    },
+    {
+      "category": "Home & Kitchen",
+      "order_lines": 1281,
+      "gross_sales": 2970817.05,
+      "returned_lines": 84,
+      "refund_amount": 143102.77,
+      "return_rate_pct": 6.56
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "order_lines": 1249,
+      "gross_sales": 1246367.32,
+      "returned_lines": 60,
+      "refund_amount": 42725.24,
+      "return_rate_pct": 4.8
+    }
+  ],
+  "return_rate_by_region": [
+    {
+      "region": "North",
+      "order_lines": 1466,
+      "returned_lines": 146,
+      "refund_amount": 244077.2,
+      "return_rate_pct": 9.96
+    },
+    {
+      "region": "Central",
+      "order_lines": 1684,
+      "returned_lines": 155,
+      "refund_amount": 300921.6,
+      "return_rate_pct": 9.2
+    },
+    {
+      "region": "West",
+      "order_lines": 1513,
+      "returned_lines": 126,
+      "refund_amount": 197534.22,
+      "return_rate_pct": 8.33
+    },
+    {
+      "region": "Unknown",
+      "order_lines": 72,
+      "returned_lines": 6,
+      "refund_amount": 4133.26,
+      "return_rate_pct": 8.33
+    },
+    {
+      "region": "South",
+      "order_lines": 1433,
+      "returned_lines": 110,
+      "refund_amount": 188377.56,
+      "return_rate_pct": 7.68
+    },
+    {
+      "region": "East",
+      "order_lines": 1371,
+      "returned_lines": 103,
+      "refund_amount": 159317.48,
+      "return_rate_pct": 7.51
+    }
+  ],
+  "monthly_trend": [
+    {
+      "month": "2025-01",
+      "order_lines": 619,
+      "gross_sales": 1387122.26,
+      "returned_lines": 53,
+      "refund_amount": 83641.13,
+      "return_rate_pct": 8.56
+    },
+    {
+      "month": "2025-02",
+      "order_lines": 604,
+      "gross_sales": 1477694.09,
+      "returned_lines": 60,
+      "refund_amount": 128463.98,
+      "return_rate_pct": 9.93
+    },
+    {
+      "month": "2025-03",
+      "order_lines": 692,
+      "gross_sales": 1627398.7,
+      "returned_lines": 59,
+      "refund_amount": 83895.7,
+      "return_rate_pct": 8.53
+    },
+    {
+      "month": "2025-04",
+      "order_lines": 651,
+      "gross_sales": 1559084.1,
+      "returned_lines": 58,
+      "refund_amount": 133035.02,
+      "return_rate_pct": 8.91
+    },
+    {
+      "month": "2025-05",
+      "order_lines": 647,
+      "gross_sales": 1477683.29,
+      "returned_lines": 56,
+      "refund_amount": 81635.13,
+      "return_rate_pct": 8.66
+    },
+    {
+      "month": "2025-06",
+      "order_lines": 591,
+      "gross_sales": 1353348.54,
+      "returned_lines": 60,
+      "refund_amount": 87294.78,
+      "return_rate_pct": 10.15
+    },
+    {
+      "month": "2025-07",
+      "order_lines": 636,
+      "gross_sales": 1480196.73,
+      "returned_lines": 58,
+      "refund_amount": 101902.54,
+      "return_rate_pct": 9.12
+    },
+    {
+      "month": "2025-08",
+      "order_lines": 626,
+      "gross_sales": 1424492.95,
+      "returned_lines": 52,
+      "refund_amount": 103841.51,
+      "return_rate_pct": 8.31
+    },
+    {
+      "month": "2025-09",
+      "order_lines": 584,
+      "gross_sales": 1354428.85,
+      "returned_lines": 44,
+      "refund_amount": 70658.34,
+      "return_rate_pct": 7.53
+    },
+    {
+      "month": "2025-10",
+      "order_lines": 646,
+      "gross_sales": 1441886.42,
+      "returned_lines": 59,
+      "refund_amount": 82075.59,
+      "return_rate_pct": 9.13
+    },
+    {
+      "month": "2025-11",
+      "order_lines": 561,
+      "gross_sales": 1306327.63,
+      "returned_lines": 35,
+      "refund_amount": 51136.76,
+      "return_rate_pct": 6.24
+    },
+    {
+      "month": "2025-12",
+      "order_lines": 682,
+      "gross_sales": 1568554.38,
+      "returned_lines": 52,
+      "refund_amount": 86780.84,
+      "return_rate_pct": 7.62
+    }
+  ],
+  "refund_by_status": [
+    {
+      "refund_status": "Full",
+      "return_count": 394,
+      "refund_amount": 914090.39
+    },
+    {
+      "refund_status": "Not refunded",
+      "return_count": 65,
+      "refund_amount": 0.0
+    },
+    {
+      "refund_status": "Partial",
+      "return_count": 119,
+      "refund_amount": 171260.23
+    },
+    {
+      "refund_status": "Pending",
+      "return_count": 68,
+      "refund_amount": 9010.7
+    }
+  ]
+}
