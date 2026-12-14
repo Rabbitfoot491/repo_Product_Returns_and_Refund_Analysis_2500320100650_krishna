@@ -1,0 +1,26 @@
+test,result,detail
+T1_no_duplicate_keys_products,PASS,"120 rows, 0 duplicates"
+T1_no_duplicate_keys_customers,PASS,"1500 rows, 0 duplicates"
+T1_no_duplicate_keys_orders,PASS,"4994 rows, 0 duplicates"
+T1_no_duplicate_keys_order_items,PASS,"7539 rows, 0 duplicates"
+T1_no_duplicate_keys_returns,PASS,"646 rows, 0 duplicates"
+T2_no_missing_required_products,PASS,0 missing values
+T2_no_missing_required_customers,PASS,0 missing values
+T2_no_missing_required_orders,PASS,0 missing values
+T2_no_missing_required_order_items,PASS,0 missing values
+T2_no_missing_required_returns,PASS,0 missing values
+T3_quantity_positive,PASS,min quantity 1
+T3_discount_range,PASS,range 0.0–20.0
+T3_refund_non_negative,PASS,min refund 0.0
+T3_prices_positive,PASS,all unit prices > 0
+T3_return_after_order,PASS,"min days order to return 1, max 20"
+T4_items_have_product,PASS,0 unmatched
+T4_items_have_order,PASS,0 unmatched
+T4_orders_have_customer,PASS,0 unmatched
+T4_returns_have_order_item,PASS,0 unmatched
+T4_returns_have_order,PASS,0 unmatched
+T5_python_sql_gross_sales_equal,PASS,SQL 17458217.94 vs Python 17458217.94
+T5_python_sql_refund_equal,PASS,SQL 1094361.32 vs Python 1094361.32
+T5_python_sql_counts_equal,PASS,SQL lines 7539 / returns 646 vs Python 7539 / 646
+T6_hand_check_5_products_return_rate,PASS,"{'P026': 24.14, 'P105': 23.44, 'P113': 21.43, 'P109': 20.83, 'P116': 20.0}"
+T7_orphan_returns_reported,PASS,"log 15, file 15, kpis 15"
