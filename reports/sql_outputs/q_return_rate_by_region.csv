@@ -1,0 +1,7 @@
+region,orders,order_lines,returned_lines,return_rate_pct,refund_amount
+North,976,1466,146,9.96,244077.2
+Central,1084,1684,155,9.2,300921.6
+West,1015,1513,126,8.33,197534.22
+Unknown,48,72,6,8.33,4133.26
+South,957,1433,110,7.68,188377.56
+East,914,1371,103,7.51,159317.48

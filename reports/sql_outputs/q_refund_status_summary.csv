@@ -1,0 +1,5 @@
+refund_status,return_count,share_pct,refund_amount,avg_days_order_to_return
+Full,394,60.99,914090.39,10.6
+Partial,119,18.42,171260.23,10.5
+Pending,68,10.53,9010.7,11.4
+Not refunded,65,10.06,0.0,11.2

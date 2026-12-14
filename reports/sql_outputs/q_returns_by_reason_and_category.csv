@@ -1,0 +1,41 @@
+category,return_reason,return_count,refund_amount
+Beauty & Personal Care,Quality not as expected,26,22328.61
+Beauty & Personal Care,Changed mind,16,11389.49
+Beauty & Personal Care,Missing parts/accessories,6,2487.03
+Beauty & Personal Care,Late delivery,6,1634.24
+Beauty & Personal Care,Defective/Damaged,4,2757.09
+Beauty & Personal Care,Wrong item delivered,2,2128.78
+Electronics,Missing parts/accessories,30,91186.33
+Electronics,Defective/Damaged,23,59793.51
+Electronics,Quality not as expected,16,42887.37
+Electronics,Late delivery,9,45306.67
+Electronics,Wrong item delivered,6,13293.73
+Electronics,Changed mind,5,8353.55
+Electronics,Size/Fit issue,2,4688.15
+Fashion,Size/Fit issue,58,82760.5
+Fashion,Quality not as expected,26,28264.14
+Fashion,Changed mind,21,23796.52
+Fashion,Wrong item delivered,16,22236.49
+Fashion,Defective/Damaged,14,22317.59
+Fashion,Late delivery,10,21982.28
+Fashion,Missing parts/accessories,2,2932.41
+Footwear,Size/Fit issue,80,136586.65
+Footwear,Quality not as expected,17,22890.26
+Footwear,Defective/Damaged,16,19998.18
+Footwear,Changed mind,16,17897.75
+Footwear,Late delivery,15,23371.12
+Footwear,Wrong item delivered,12,17764.85
+Footwear,Missing parts/accessories,4,8883.93
+Home & Kitchen,Quality not as expected,17,22530.86
+Home & Kitchen,Changed mind,16,31107.93
+Home & Kitchen,Wrong item delivered,13,15700.63
+Home & Kitchen,Missing parts/accessories,13,25042.68
+Home & Kitchen,Late delivery,13,26981.69
+Home & Kitchen,Defective/Damaged,12,21738.98
+Sports & Fitness,Size/Fit issue,22,21921.14
+Sports & Fitness,Defective/Damaged,21,47030.39
+Sports & Fitness,Changed mind,20,34688.97
+Sports & Fitness,Quality not as expected,17,23455.9
+Sports & Fitness,Late delivery,11,26237.86
+Sports & Fitness,Missing parts/accessories,7,14476.13
+Sports & Fitness,Wrong item delivered,6,23530.94

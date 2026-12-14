@@ -1,0 +1,29 @@
+return_reason,return_count,share_pct,refund_amount,avg_refund,refund_bucket
+Size/Fit issue,99,15.33,217548.47,2197.46,Full refund
+Quality not as expected,68,10.53,126434.72,1859.33,Full refund
+Changed mind,61,9.44,113917.41,1867.5,Full refund
+Defective/Damaged,54,8.36,138616.04,2566.96,Full refund
+Wrong item delivered,39,6.04,86823.49,2226.24,Full refund
+Late delivery,37,5.73,114785.75,3102.32,Full refund
+Missing parts/accessories,36,5.57,115964.51,3221.24,Full refund
+Quality not as expected,27,4.18,35922.42,1330.46,Partial refund
+Size/Fit issue,25,3.87,27261.36,1090.45,Partial refund
+Size/Fit issue,19,2.94,0.0,0.0,Not refunded
+Size/Fit issue,19,2.94,1146.61,60.35,Refund pending
+Defective/Damaged,18,2.79,35019.7,1945.54,Partial refund
+Late delivery,15,2.32,27449.57,1829.97,Partial refund
+Changed mind,13,2.01,11633.97,894.92,Partial refund
+Missing parts/accessories,13,2.01,26141.28,2010.87,Partial refund
+Quality not as expected,13,2.01,0.0,0.0,Not refunded
+Changed mind,12,1.86,1682.83,140.24,Refund pending
+Quality not as expected,11,1.7,0.0,0.0,Refund pending
+Defective/Damaged,9,1.39,0.0,0.0,Not refunded
+Defective/Damaged,9,1.39,0.0,0.0,Refund pending
+Changed mind,8,1.24,0.0,0.0,Not refunded
+Wrong item delivered,8,1.24,7831.93,978.99,Partial refund
+Late delivery,7,1.08,3278.54,468.36,Refund pending
+Missing parts/accessories,7,1.08,2902.72,414.67,Refund pending
+Missing parts/accessories,6,0.93,0.0,0.0,Not refunded
+Late delivery,5,0.77,0.0,0.0,Not refunded
+Wrong item delivered,5,0.77,0.0,0.0,Not refunded
+Wrong item delivered,3,0.46,0.0,0.0,Refund pending

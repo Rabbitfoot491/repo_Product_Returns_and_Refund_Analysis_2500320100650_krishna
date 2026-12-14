@@ -1,0 +1,11 @@
+product_id,product_name,category,order_lines,returned_lines,return_rate_pct,refund_amount
+P026,ModaWear Fashion Model 06,Fashion,58,14,24.14,10407.25
+P105,UrbanSole Footwear Model 05,Footwear,64,15,23.44,16558.76
+P113,UrbanSole Footwear Model 13,Footwear,56,12,21.43,12560.13
+P109,UrbanSole Footwear Model 09,Footwear,72,15,20.83,26146.49
+P116,StepUp Footwear Model 16,Footwear,35,7,20.0,18133.65
+P039,UrbanVogue Fashion Model 19,Fashion,48,9,18.75,8927.33
+P119,UrbanSole Footwear Model 19,Footwear,53,9,16.98,21371.35
+P034,TrendLine Fashion Model 14,Fashion,67,11,16.42,18376.96
+P117,StepUp Footwear Model 17,Footwear,60,9,15.0,13903.05
+P101,UrbanSole Footwear Model 01,Footwear,54,8,14.81,8778.44
