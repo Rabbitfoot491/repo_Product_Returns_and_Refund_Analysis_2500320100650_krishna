@@ -1,0 +1,21 @@
+issue,rule_applied,rows_affected
+duplicate_rows_products,"Drop exact duplicate rows, keep first occurrence",5
+duplicate_rows_customers,"Drop exact duplicate rows, keep first occurrence",5
+duplicate_rows_orders,"Drop exact duplicate rows, keep first occurrence",0
+duplicate_rows_order_items,"Drop exact duplicate rows, keep first occurrence",10
+duplicate_rows_returns,"Drop exact duplicate rows, keep first occurrence",10
+inconsistent_text_category,Strip whitespace and standardise case (title case),40
+inconsistent_text_region,Strip whitespace and standardise case (title case),0
+inconsistent_text_city,Strip whitespace and standardise case (title case),0
+inconsistent_text_return_reason,Strip whitespace and standardise case (title case),0
+inconsistent_text_return_status,Strip whitespace and standardise case (title case),0
+inconsistent_text_refund_status,Map refund_status to canonical values (Full/Partial/Pending/Not refunded),0
+missing_customers_region,Fill missing region with 'Unknown',15
+missing_products_unit_price,Fill missing unit_price with category median,5
+missing_order_items_discount_pct,Fill missing discount_pct with 0,20
+missing_returns_refund_status,Fill missing refund_status with 'Pending',10
+invalid_quantity_order_items,Set quantity <= 0 / missing to 1 and recompute line_total,8
+invalid_date_orders,Drop orders with unparseable order_date,6
+order_items_of_invalid_date_orders,Drop order_items of dropped invalid-date orders,8
+invalid_date_returns,Drop returns with unparseable return_date,4
+orphan_returns,Drop returns with no matching order_item_id (listed in reports/orphan_returns.csv),15

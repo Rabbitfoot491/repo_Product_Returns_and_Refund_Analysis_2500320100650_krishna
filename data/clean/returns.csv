@@ -1,0 +1,647 @@
+return_id,order_item_id,order_id,return_date,return_reason,return_status,refund_status,refund_amount
+R0200,OI00702,O00461,2025-11-06,Changed mind,Approved,Full,1137.65
+R0499,OI05370,O03558,2025-11-15,Changed mind,Approved,Full,2095.8
+R0602,OI05662,O03757,2025-02-08,Wrong item delivered,Pending,Full,5755.62
+R0261,OI02371,O01560,2025-04-28,Late delivery,Approved,Full,668.6
+R0413,OI02561,O01688,2025-06-11,Late delivery,Approved,Partial,1118.78
+R0436,OI01433,O00945,2025-08-25,Size/Fit issue,Approved,Partial,574.81
+R0435,OI02336,O01534,2025-02-21,Quality not as expected,Approved,Full,1047.2
+R0018,OI03460,O02292,2025-03-21,Defective/Damaged,Rejected,Not refunded,0.0
+R0019,OI02245,O01475,2025-01-17,Quality not as expected,Rejected,Not refunded,0.0
+R0342,OI03184,O02106,2025-02-21,Late delivery,Approved,Pending,0.0
+R0063,OI04075,O02715,2025-09-23,Changed mind,Approved,Full,2527.99
+R0564,OI06647,O04409,2025-11-02,Size/Fit issue,Approved,Pending,0.0
+R0255,OI05946,O03949,2025-06-12,Size/Fit issue,Approved,Full,2278.35
+R0412,OI01751,O01161,2025-06-20,Defective/Damaged,Approved,Full,1011.61
+R0479,OI06694,O04441,2025-04-14,Changed mind,Rejected,Not refunded,0.0
+R0122,OI02898,O01917,2025-08-27,Late delivery,Approved,Pending,0.0
+R0456,OI07003,O04639,2025-02-01,Quality not as expected,Approved,Full,2999.71
+R0024,OI02769,O01830,2025-12-03,Late delivery,Approved,Full,1327.42
+R0401,OI06642,O04406,2025-03-07,Changed mind,Approved,Full,1047.06
+R0165,OI03233,O02138,2025-07-06,Defective/Damaged,Pending,Pending,0.0
+R0406,OI03066,O02029,2025-03-15,Quality not as expected,Approved,Full,2839.1
+R0135,OI06349,O04219,2025-01-06,Defective/Damaged,Approved,Full,4372.01
+R0048,OI03437,O02276,2025-03-26,Changed mind,Approved,Full,3346.27
+R0486,OI05042,O03349,2025-03-01,Size/Fit issue,Approved,Full,2396.0
+R0364,OI04713,O03141,2025-11-12,Wrong item delivered,Approved,Full,4060.92
+R0145,OI05447,O03611,2025-08-04,Wrong item delivered,Approved,Partial,875.1
+R0054,OI04321,O02869,2025-12-07,Size/Fit issue,Approved,Full,819.0
+R0211,OI07518,O04982,2025-12-11,Size/Fit issue,Approved,Full,1205.44
+R0230,OI03130,O02075,2025-12-25,Size/Fit issue,Approved,Pending,0.0
+R0347,OI00696,O00457,2025-07-31,Quality not as expected,Approved,Partial,2386.14
+R0447,OI03934,O02619,2025-04-03,Late delivery,Approved,Full,4184.3
+R0511,OI01992,O01320,2025-10-04,Size/Fit issue,Approved,Full,1443.35
+R0307,OI02379,O01563,2025-05-25,Late delivery,Rejected,Not refunded,0.0
+R0205,OI04083,O02720,2025-03-19,Defective/Damaged,Approved,Full,2933.02
+R0442,OI04627,O03082,2025-12-31,Defective/Damaged,Approved,Full,2879.2
+R0641,OI01630,O01080,2025-08-03,Late delivery,Approved,Partial,2007.14
+R0340,OI05640,O03742,2025-11-21,Changed mind,Approved,Full,584.5
+R0041,OI07183,O04763,2025-04-05,Missing parts/accessories,Rejected,Not refunded,0.0
+R0585,OI05087,O03381,2025-05-29,Defective/Damaged,Approved,Full,1621.4
+R0049,OI04644,O03094,2025-09-26,Defective/Damaged,Rejected,Not refunded,0.0
+R0134,OI00713,O00467,2025-06-01,Wrong item delivered,Rejected,Not refunded,0.0
+R0349,OI00264,O00179,2025-12-09,Size/Fit issue,Approved,Partial,1448.53
+R0162,OI07412,O04911,2025-11-25,Defective/Damaged,Approved,Pending,0.0
+R0526,OI04349,O02887,2025-04-14,Wrong item delivered,Approved,Pending,0.0
+R0053,OI06952,O04603,2025-07-03,Changed mind,Approved,Full,1755.0
+R0610,OI04604,O03063,2025-01-14,Late delivery,Approved,Full,411.61
+R0028,OI00704,O00462,2025-12-31,Size/Fit issue,Approved,Full,4062.71
+R0460,OI05445,O03611,2025-08-01,Quality not as expected,Approved,Partial,919.07
+R0180,OI07079,O04690,2025-07-04,Missing parts/accessories,Approved,Partial,2311.87
+R0468,OI06339,O04212,2025-12-14,Defective/Damaged,Approved,Full,3621.63
+R0248,OI06399,O04247,2025-06-16,Defective/Damaged,Approved,Partial,464.3
+R0182,OI03602,O02389,2025-03-03,Late delivery,Approved,Full,1775.4
+R0446,OI06020,O04000,2025-01-23,Size/Fit issue,Approved,Full,1115.11
+R0449,OI01184,O00776,2025-06-11,Wrong item delivered,Approved,Partial,1972.64
+R0536,OI07363,O04879,2025-08-19,Late delivery,Approved,Full,2351.85
+R0474,OI00484,O00318,2025-04-13,Quality not as expected,Approved,Full,2917.78
+R0008,OI02156,O01422,2025-10-15,Missing parts/accessories,Rejected,Not refunded,0.0
+R0198,OI06083,O04045,2025-03-25,Quality not as expected,Approved,Pending,0.0
+R0201,OI00992,O00646,2025-06-21,Size/Fit issue,Approved,Full,9330.98
+R0525,OI00215,O00147,2025-05-23,Defective/Damaged,Pending,Pending,0.0
+R0245,OI00142,O00094,2025-01-10,Changed mind,Approved,Full,445.44
+R0212,OI06362,O04226,2025-05-06,Size/Fit issue,Approved,Full,1048.65
+R0537,OI00534,O00352,2025-04-16,Size/Fit issue,Approved,Full,919.99
+R0579,OI02637,O01738,2025-12-31,Size/Fit issue,Approved,Partial,1421.98
+R0281,OI05991,O03982,2025-02-06,Defective/Damaged,Approved,Full,3209.73
+R0034,OI06479,O04299,2025-08-04,Defective/Damaged,Approved,Full,3130.08
+R0274,OI02252,O01481,2025-10-04,Defective/Damaged,Approved,Full,1709.27
+R0619,OI04608,O03067,2025-09-23,Changed mind,Approved,Full,2566.92
+R0057,OI00218,O00149,2025-12-31,Changed mind,Approved,Full,1974.92
+R0014,OI04669,O03110,2025-06-13,Quality not as expected,Approved,Full,1851.76
+R0164,OI00046,O00028,2025-02-24,Size/Fit issue,Approved,Full,5269.28
+R0550,OI06140,O04084,2025-01-30,Changed mind,Approved,Full,3408.32
+R0556,OI03808,O02537,2025-09-13,Quality not as expected,Approved,Full,1838.81
+R0186,OI01728,O01145,2025-07-03,Missing parts/accessories,Pending,Pending,0.0
+R0353,OI06321,O04200,2025-05-24,Quality not as expected,Pending,Full,915.14
+R0118,OI01779,O01180,2025-05-24,Size/Fit issue,Approved,Full,672.02
+R0516,OI06673,O04427,2025-10-18,Quality not as expected,Approved,Full,1749.82
+R0032,OI06887,O04558,2025-08-20,Changed mind,Approved,Full,2826.7
+R0178,OI06581,O04365,2025-12-18,Defective/Damaged,Approved,Partial,4743.56
+R0267,OI02513,O01656,2025-11-16,Size/Fit issue,Approved,Full,1926.32
+R0177,OI00542,O00357,2025-05-19,Changed mind,Approved,Full,3366.5
+R0294,OI07017,O04649,2025-02-14,Quality not as expected,Approved,Pending,0.0
+R0580,OI06752,O04474,2025-02-02,Missing parts/accessories,Approved,Full,644.82
+R0121,OI07223,O04788,2025-01-26,Late delivery,Approved,Full,1191.31
+R0450,OI03056,O02024,2025-03-13,Changed mind,Approved,Pending,0.0
+R0321,OI07235,O04797,2025-03-10,Defective/Damaged,Approved,Full,4007.04
+R0503,OI07358,O04876,2025-12-01,Changed mind,Approved,Full,612.49
+R0448,OI01034,O00673,2025-12-31,Quality not as expected,Approved,Full,3074.46
+R0444,OI06406,O04251,2025-11-25,Late delivery,Approved,Partial,3894.39
+R0011,OI05630,O03737,2025-08-12,Wrong item delivered,Approved,Full,1628.26
+R0575,OI05261,O03488,2025-12-10,Defective/Damaged,Approved,Pending,0.0
+R0508,OI07378,O04890,2025-08-29,Size/Fit issue,Approved,Full,908.45
+R0411,OI04030,O02686,2025-08-08,Changed mind,Approved,Full,338.61
+R0078,OI06600,O04377,2025-12-18,Defective/Damaged,Approved,Full,786.23
+R0130,OI04571,O03039,2025-11-06,Late delivery,Approved,Full,1879.26
+R0250,OI04147,O02766,2025-12-31,Changed mind,Pending,Partial,2098.03
+R0429,OI02011,O01331,2025-12-06,Size/Fit issue,Approved,Partial,218.93
+R0005,OI00342,O00227,2025-12-29,Wrong item delivered,Approved,Full,1454.37
+R0608,OI01322,O00866,2025-02-05,Missing parts/accessories,Approved,Partial,3077.9
+R0208,OI06526,O04331,2025-05-14,Late delivery,Pending,Full,1815.49
+R0098,OI05067,O03367,2025-06-27,Quality not as expected,Approved,Full,611.04
+R0252,OI03865,O02572,2025-10-31,Size/Fit issue,Approved,Full,1008.04
+R0590,OI05617,O03726,2025-07-17,Size/Fit issue,Approved,Partial,1834.71
+R0374,OI02486,O01638,2025-06-26,Changed mind,Approved,Full,1363.41
+R0058,OI01607,O01062,2025-05-21,Defective/Damaged,Approved,Partial,789.96
+R0626,OI07418,O04914,2025-01-10,Size/Fit issue,Pending,Full,1201.48
+R0214,OI02887,O01909,2025-09-08,Size/Fit issue,Pending,Partial,2265.78
+R0628,OI05053,O03356,2025-09-24,Defective/Damaged,Approved,Full,1689.77
+R0576,OI04087,O02722,2025-07-19,Changed mind,Approved,Full,494.61
+R0470,OI03690,O02451,2025-05-22,Size/Fit issue,Approved,Pending,0.0
+R0545,OI07008,O04643,2025-07-27,Wrong item delivered,Approved,Full,1324.82
+R0473,OI02817,O01868,2025-05-06,Missing parts/accessories,Approved,Full,3201.8
+R0521,OI01308,O00859,2025-08-27,Late delivery,Approved,Pending,0.0
+R0502,OI07214,O04783,2025-08-08,Late delivery,Approved,Partial,1502.24
+R0607,OI02894,O01914,2025-02-11,Defective/Damaged,Approved,Full,2644.96
+R0633,OI00811,O00531,2025-07-24,Defective/Damaged,Approved,Pending,0.0
+R0646,OI06472,O04295,2025-06-03,Defective/Damaged,Approved,Full,2469.3
+R0361,OI02174,O01432,2025-09-07,Changed mind,Approved,Pending,0.0
+R0603,OI00561,O00369,2025-01-22,Missing parts/accessories,Approved,Partial,742.26
+R0400,OI05398,O03580,2025-07-17,Changed mind,Approved,Full,1771.07
+R0142,OI03077,O02035,2025-02-21,Missing parts/accessories,Approved,Full,2194.66
+R0630,OI01913,O01270,2025-12-31,Defective/Damaged,Approved,Full,849.08
+R0062,OI02599,O01714,2025-12-31,Late delivery,Approved,Partial,2505.18
+R0073,OI01373,O00903,2025-10-14,Wrong item delivered,Pending,Full,1352.37
+R0139,OI06388,O04241,2025-10-21,Quality not as expected,Pending,Partial,206.26
+R0487,OI06376,O04234,2025-06-19,Size/Fit issue,Rejected,Not refunded,0.0
+R0441,OI03025,O02003,2025-04-30,Size/Fit issue,Pending,Pending,0.0
+R0341,OI03041,O02014,2025-03-13,Defective/Damaged,Approved,Full,2176.94
+R0522,OI02768,O01829,2025-06-08,Size/Fit issue,Pending,Pending,0.0
+R0006,OI06030,O04008,2025-02-19,Size/Fit issue,Approved,Full,4300.51
+R0206,OI00018,O00011,2025-05-10,Late delivery,Approved,Full,2856.51
+R0615,OI03895,O02590,2025-12-31,Defective/Damaged,Rejected,Not refunded,0.0
+R0213,OI02281,O01501,2025-10-31,Size/Fit issue,Pending,Full,940.55
+R0483,OI02020,O01337,2025-12-31,Defective/Damaged,Approved,Full,1727.88
+R0315,OI02068,O01371,2025-04-26,Missing parts/accessories,Approved,Full,13336.47
+R0434,OI00003,O00002,2025-04-09,Changed mind,Approved,Partial,731.81
+R0524,OI07522,O04984,2025-08-11,Defective/Damaged,Approved,Full,1242.41
+R0056,OI04614,O03072,2025-02-10,Size/Fit issue,Approved,Full,2269.23
+R0350,OI02346,O01541,2025-05-30,Late delivery,Approved,Full,2554.64
+R0317,OI07348,O04871,2025-12-31,Size/Fit issue,Approved,Pending,0.0
+R0394,OI00383,O00253,2025-09-07,Changed mind,Approved,Full,2210.68
+R0391,OI03659,O02428,2025-03-10,Quality not as expected,Approved,Full,1716.93
+R0096,OI01236,O00809,2025-04-27,Defective/Damaged,Approved,Partial,2784.93
+R0404,OI03961,O02636,2025-12-26,Changed mind,Approved,Full,812.43
+R0373,OI04021,O02681,2025-09-08,Wrong item delivered,Approved,Partial,656.8
+R0423,OI05771,O03833,2025-05-30,Late delivery,Approved,Full,3165.59
+R0596,OI05039,O03347,2025-11-13,Late delivery,Rejected,Not refunded,0.0
+R0021,OI00544,O00358,2025-08-10,Quality not as expected,Approved,Full,972.95
+R0094,OI03386,O02238,2025-07-25,Defective/Damaged,Approved,Full,10126.56
+R0138,OI05541,O03674,2025-05-15,Defective/Damaged,Rejected,Not refunded,0.0
+R0551,OI00085,O00055,2025-06-22,Size/Fit issue,Approved,Full,970.4
+R0577,OI04882,O03247,2025-10-19,Defective/Damaged,Pending,Full,1320.76
+R0204,OI06071,O04037,2025-02-08,Changed mind,Approved,Full,1591.67
+R0561,OI02115,O01400,2025-03-27,Wrong item delivered,Pending,Full,785.91
+R0571,OI05739,O03810,2025-07-04,Late delivery,Approved,Full,3042.43
+R0192,OI05895,O03915,2025-05-02,Quality not as expected,Approved,Partial,832.38
+R0316,OI02581,O01705,2025-04-23,Quality not as expected,Approved,Full,2405.13
+R0532,OI00547,O00360,2025-10-12,Defective/Damaged,Approved,Full,926.83
+R0297,OI02689,O01773,2025-09-02,Late delivery,Approved,Full,1904.01
+R0462,OI03183,O02105,2025-12-15,Defective/Damaged,Approved,Full,3365.5
+R0203,OI02586,O01708,2025-11-09,Quality not as expected,Approved,Pending,0.0
+R0558,OI07423,O04919,2025-12-31,Missing parts/accessories,Approved,Partial,414.54
+R0614,OI04500,O02983,2025-11-18,Defective/Damaged,Approved,Pending,0.0
+R0290,OI05258,O03485,2025-03-20,Quality not as expected,Approved,Full,2589.72
+R0263,OI02575,O01701,2025-12-21,Changed mind,Approved,Pending,0.0
+R0306,OI01355,O00892,2025-03-21,Wrong item delivered,Pending,Partial,457.33
+R0099,OI01108,O00722,2025-03-10,Changed mind,Approved,Partial,560.31
+R0079,OI01720,O01140,2025-11-10,Defective/Damaged,Approved,Full,880.2
+R0222,OI01398,O00921,2025-04-23,Size/Fit issue,Approved,Full,1874.28
+R0103,OI03951,O02629,2025-08-05,Quality not as expected,Pending,Full,750.13
+R0336,OI00443,O00290,2025-10-22,Wrong item delivered,Approved,Full,1865.48
+R0072,OI01417,O00933,2025-03-18,Late delivery,Approved,Partial,1442.52
+R0153,OI06016,O03998,2025-07-03,Changed mind,Approved,Partial,592.44
+R0132,OI07491,O04967,2025-05-17,Changed mind,Approved,Full,2969.97
+R0275,OI03396,O02245,2025-04-04,Quality not as expected,Approved,Full,1881.67
+R0240,OI06395,O04245,2025-01-11,Quality not as expected,Approved,Full,4167.57
+R0091,OI02900,O01919,2025-02-21,Size/Fit issue,Approved,Full,2764.36
+R0036,OI01482,O00978,2025-03-17,Quality not as expected,Approved,Full,3413.42
+R0636,OI04981,O03309,2025-06-03,Wrong item delivered,Rejected,Not refunded,0.0
+R0396,OI00558,O00368,2025-10-23,Wrong item delivered,Approved,Full,2086.62
+R0168,OI04921,O03271,2025-05-02,Size/Fit issue,Approved,Full,1222.35
+R0026,OI03246,O02146,2025-07-30,Size/Fit issue,Approved,Full,826.88
+R0557,OI01737,O01150,2025-05-12,Size/Fit issue,Pending,Full,2547.91
+R0480,OI07048,O04669,2025-10-29,Size/Fit issue,Pending,Pending,0.0
+R0227,OI06271,O04165,2025-07-27,Late delivery,Approved,Full,928.28
+R0613,OI06175,O04105,2025-08-28,Changed mind,Pending,Full,1619.87
+R0643,OI04665,O03106,2025-06-27,Missing parts/accessories,Approved,Full,1717.25
+R0553,OI07455,O04941,2025-11-16,Size/Fit issue,Rejected,Not refunded,0.0
+R0605,OI03026,O02003,2025-05-06,Quality not as expected,Approved,Partial,316.86
+R0387,OI07498,O04971,2025-01-23,Late delivery,Approved,Partial,972.42
+R0476,OI02405,O01584,2025-04-02,Size/Fit issue,Approved,Full,931.51
+R0190,OI05552,O03682,2025-10-22,Size/Fit issue,Rejected,Not refunded,0.0
+R0357,OI05590,O03706,2025-07-06,Size/Fit issue,Approved,Full,2540.04
+R0270,OI00744,O00487,2025-11-10,Quality not as expected,Approved,Full,1238.63
+R0554,OI01857,O01234,2025-03-30,Changed mind,Approved,Full,695.06
+R0507,OI05684,O03771,2025-03-24,Late delivery,Approved,Partial,1051.99
+R0360,OI05809,O03855,2025-10-19,Size/Fit issue,Approved,Full,3168.73
+R0150,OI03664,O02432,2025-02-09,Wrong item delivered,Approved,Full,1612.42
+R0159,OI04577,O03044,2025-08-25,Missing parts/accessories,Rejected,Not refunded,0.0
+R0570,OI00077,O00050,2025-01-09,Defective/Damaged,Approved,Full,1052.17
+R0277,OI05671,O03762,2025-02-16,Quality not as expected,Approved,Full,754.49
+R0023,OI02916,O01931,2025-04-07,Wrong item delivered,Approved,Full,2114.36
+R0445,OI07462,O04947,2025-04-24,Size/Fit issue,Approved,Full,2101.59
+R0061,OI00856,O00560,2025-06-04,Quality not as expected,Approved,Full,2685.98
+R0463,OI05184,O03440,2025-05-19,Missing parts/accessories,Approved,Full,2039.29
+R0040,OI05645,O03747,2025-08-11,Defective/Damaged,Approved,Full,3048.9
+R0407,OI04014,O02676,2025-05-21,Missing parts/accessories,Approved,Partial,2591.66
+R0606,OI00540,O00356,2025-11-23,Wrong item delivered,Rejected,Not refunded,0.0
+R0173,OI03058,O02026,2025-03-24,Wrong item delivered,Approved,Partial,310.5
+R0382,OI01065,O00694,2025-03-29,Size/Fit issue,Approved,Pending,796.31
+R0166,OI04255,O02828,2025-06-09,Quality not as expected,Approved,Partial,2660.72
+R0397,OI01525,O01006,2025-02-28,Missing parts/accessories,Pending,Full,3390.97
+R0309,OI04490,O02976,2025-05-02,Wrong item delivered,Approved,Full,2247.94
+R0393,OI02596,O01713,2025-05-21,Late delivery,Rejected,Not refunded,0.0
+R0127,OI05357,O03551,2025-06-21,Missing parts/accessories,Approved,Full,1671.76
+R0466,OI06661,O04418,2025-04-03,Missing parts/accessories,Approved,Full,1249.2
+R0568,OI05751,O03819,2025-10-17,Changed mind,Rejected,Not refunded,0.0
+R0599,OI01246,O00816,2025-01-12,Changed mind,Approved,Partial,547.62
+R0542,OI03034,O02008,2025-11-01,Missing parts/accessories,Approved,Full,3347.17
+R0033,OI01648,O01093,2025-07-31,Defective/Damaged,Pending,Full,2945.08
+R0500,OI02755,O01821,2025-02-12,Defective/Damaged,Pending,Full,1853.85
+R0246,OI02024,O01339,2025-03-30,Quality not as expected,Approved,Full,1621.75
+R0482,OI03500,O02318,2025-11-02,Size/Fit issue,Pending,Full,2255.04
+R0075,OI00125,O00080,2025-08-12,Size/Fit issue,Approved,Full,4692.11
+R0104,OI03955,O02632,2025-12-24,Wrong item delivered,Approved,Partial,609.58
+R0296,OI01637,O01084,2025-09-16,Changed mind,Approved,Partial,1162.96
+R0547,OI07270,O04822,2025-12-31,Changed mind,Approved,Full,1306.68
+R0354,OI04574,O03041,2025-08-21,Missing parts/accessories,Approved,Full,3745.14
+R0110,OI01993,O01321,2025-08-02,Size/Fit issue,Approved,Full,786.86
+R0539,OI03809,O02537,2025-09-18,Missing parts/accessories,Rejected,Not refunded,0.0
+R0137,OI02046,O01355,2025-10-10,Defective/Damaged,Rejected,Not refunded,0.0
+R0591,OI02835,O01878,2025-08-08,Changed mind,Approved,Full,5289.86
+R0116,OI06287,O04175,2025-07-14,Size/Fit issue,Approved,Full,2425.21
+R0215,OI02109,O01395,2025-04-23,Defective/Damaged,Approved,Partial,1966.74
+R0221,OI01606,O01061,2025-08-04,Missing parts/accessories,Approved,Full,4742.06
+R0505,OI05824,O03866,2025-03-11,Missing parts/accessories,Approved,Full,2040.8
+R0169,OI00413,O00273,2025-05-17,Quality not as expected,Approved,Full,805.76
+R0533,OI01964,O01304,2025-02-13,Quality not as expected,Approved,Partial,2470.94
+R0440,OI06153,O04092,2025-08-06,Wrong item delivered,Approved,Full,516.36
+R0390,OI01457,O00960,2025-01-28,Changed mind,Approved,Full,1334.27
+R0471,OI02897,O01916,2025-06-18,Size/Fit issue,Approved,Partial,357.68
+R0042,OI01851,O01231,2025-12-31,Size/Fit issue,Approved,Full,4820.38
+R0419,OI07320,O04854,2025-11-25,Changed mind,Approved,Full,1425.91
+R0266,OI02504,O01650,2025-02-15,Size/Fit issue,Approved,Partial,542.56
+R0647,OI06001,O03987,2025-03-27,Missing parts/accessories,Approved,Full,639.56
+R0451,OI00364,O00242,2025-10-09,Missing parts/accessories,Approved,Full,3954.82
+R0085,OI01547,O01022,2025-01-23,Defective/Damaged,Approved,Partial,425.71
+R0352,OI05839,O03877,2025-03-15,Size/Fit issue,Approved,Pending,0.0
+R0409,OI01988,O01317,2025-09-14,Quality not as expected,Approved,Pending,0.0
+R0228,OI03772,O02511,2025-05-13,Size/Fit issue,Approved,Full,3079.23
+R0546,OI03790,O02525,2025-07-01,Size/Fit issue,Approved,Partial,593.8
+R0366,OI02558,O01686,2025-12-15,Size/Fit issue,Approved,Full,2979.62
+R0107,OI07084,O04693,2025-04-27,Missing parts/accessories,Approved,Full,10846.77
+R0088,OI07005,O04641,2025-04-28,Wrong item delivered,Approved,Full,867.7
+R0495,OI06322,O04201,2025-09-01,Size/Fit issue,Approved,Full,2115.5
+R0519,OI04065,O02711,2025-03-08,Size/Fit issue,Approved,Full,1264.84
+R0220,OI02132,O01408,2025-12-21,Quality not as expected,Rejected,Not refunded,0.0
+R0552,OI00586,O00385,2025-08-17,Size/Fit issue,Approved,Full,1671.93
+R0283,OI02113,O01399,2025-11-05,Size/Fit issue,Approved,Full,955.52
+R0074,OI06704,O04447,2025-04-12,Quality not as expected,Pending,Full,2374.38
+R0304,OI04447,O02951,2025-11-30,Quality not as expected,Rejected,Not refunded,0.0
+R0637,OI03927,O02615,2025-04-25,Wrong item delivered,Approved,Pending,0.0
+R0318,OI05161,O03425,2025-05-05,Size/Fit issue,Approved,Full,1558.81
+R0260,OI00653,O00431,2025-02-09,Defective/Damaged,Approved,Partial,3840.25
+R0638,OI02939,O01947,2025-05-06,Quality not as expected,Approved,Full,320.49
+R0070,OI06796,O04500,2025-02-24,Size/Fit issue,Approved,Full,3653.66
+R0268,OI05982,O03976,2025-07-31,Size/Fit issue,Approved,Partial,1191.33
+R0339,OI05769,O03831,2025-08-04,Size/Fit issue,Approved,Full,1425.65
+R0131,OI05943,O03947,2025-09-15,Size/Fit issue,Approved,Full,1059.86
+R0523,OI06379,O04236,2025-07-31,Changed mind,Approved,Full,1280.66
+R0543,OI04915,O03267,2025-08-10,Changed mind,Approved,Pending,0.0
+R0291,OI03052,O02022,2025-05-19,Size/Fit issue,Approved,Partial,1125.63
+R0534,OI03834,O02554,2025-11-07,Quality not as expected,Approved,Full,319.73
+R0219,OI01784,O01183,2025-06-12,Defective/Damaged,Approved,Full,2145.41
+R0433,OI00626,O00410,2025-12-23,Missing parts/accessories,Approved,Full,3367.48
+R0176,OI06341,O04214,2025-09-08,Wrong item delivered,Approved,Full,1998.62
+R0414,OI05339,O03540,2025-04-01,Changed mind,Pending,Pending,0.0
+R0319,OI01460,O00962,2025-03-28,Wrong item delivered,Rejected,Not refunded,0.0
+R0443,OI06557,O04351,2025-03-06,Changed mind,Approved,Full,1695.89
+R0007,OI04764,O03172,2025-09-21,Quality not as expected,Approved,Full,2127.74
+R0465,OI06876,O04551,2025-06-17,Defective/Damaged,Approved,Pending,0.0
+R0648,OI01363,O00896,2025-09-09,Wrong item delivered,Approved,Full,2676.3
+R0420,OI03697,O02456,2025-12-19,Changed mind,Approved,Full,1076.59
+R0594,OI05705,O03787,2025-05-04,Size/Fit issue,Approved,Partial,1580.34
+R0179,OI03073,O02033,2025-02-05,Size/Fit issue,Approved,Pending,0.0
+R0324,OI06783,O04493,2025-11-05,Size/Fit issue,Approved,Full,1597.8
+R0592,OI01649,O01093,2025-07-21,Quality not as expected,Approved,Partial,1082.5
+R0287,OI01959,O01301,2025-10-31,Quality not as expected,Approved,Full,1333.53
+R0395,OI04739,O03157,2025-03-08,Size/Fit issue,Approved,Full,4899.23
+R0181,OI00452,O00296,2025-03-26,Changed mind,Approved,Pending,0.0
+R0003,OI05259,O03486,2025-02-08,Wrong item delivered,Approved,Full,5430.06
+R0509,OI02889,O01911,2025-02-04,Defective/Damaged,Approved,Full,918.72
+R0029,OI04282,O02845,2025-06-05,Defective/Damaged,Approved,Partial,2877.91
+R0147,OI06441,O04276,2025-12-20,Defective/Damaged,Approved,Full,2576.18
+R0084,OI05149,O03418,2025-04-14,Size/Fit issue,Approved,Full,1401.89
+R0009,OI03216,O02128,2025-04-15,Wrong item delivered,Approved,Full,2554.82
+R0481,OI07487,O04964,2025-02-18,Late delivery,Approved,Pending,0.0
+R0425,OI01070,O00696,2025-11-01,Late delivery,Approved,Full,731.65
+R0584,OI06442,O04277,2025-06-15,Size/Fit issue,Approved,Partial,1638.73
+R0149,OI02733,O01803,2025-08-28,Defective/Damaged,Rejected,Not refunded,0.0
+R0604,OI00271,O00185,2025-05-18,Quality not as expected,Rejected,Not refunded,0.0
+R0494,OI02105,O01393,2025-05-22,Defective/Damaged,Approved,Full,5156.16
+R0251,OI04762,O03171,2025-02-15,Late delivery,Pending,Full,2259.7
+R0478,OI06525,O04330,2025-06-27,Size/Fit issue,Approved,Full,2206.01
+R0109,OI02740,O01810,2025-12-14,Quality not as expected,Approved,Full,1205.63
+R0293,OI00990,O00644,2025-08-31,Missing parts/accessories,Approved,Pending,1853.26
+R0488,OI07145,O04735,2025-10-22,Size/Fit issue,Rejected,Not refunded,0.0
+R0187,OI02529,O01667,2025-10-07,Missing parts/accessories,Pending,Partial,2192.38
+R0262,OI03775,O02513,2025-09-25,Late delivery,Approved,Full,3172.72
+R0172,OI04783,O03184,2025-02-06,Size/Fit issue,Approved,Full,2052.73
+R0512,OI00384,O00254,2025-06-13,Size/Fit issue,Approved,Pending,0.0
+R0146,OI06940,O04595,2025-04-28,Changed mind,Approved,Full,979.52
+R0234,OI01919,O01274,2025-09-22,Defective/Damaged,Rejected,Not refunded,0.0
+R0083,OI02320,O01523,2025-05-26,Size/Fit issue,Approved,Full,1887.5
+R0416,OI03544,O02349,2025-10-12,Late delivery,Rejected,Not refunded,0.0
+R0372,OI00666,O00437,2025-05-19,Changed mind,Approved,Full,4635.43
+R0284,OI07285,O04832,2025-09-21,Quality not as expected,Rejected,Not refunded,0.0
+R0143,OI06607,O04381,2025-03-04,Changed mind,Approved,Full,1949.5
+R0090,OI02672,O01761,2025-06-23,Changed mind,Approved,Pending,0.0
+R0209,OI02475,O01631,2025-05-30,Late delivery,Approved,Pending,3278.54
+R0597,OI04198,O02793,2025-07-07,Quality not as expected,Pending,Pending,0.0
+R0067,OI05324,O03529,2025-09-29,Quality not as expected,Approved,Full,2957.46
+R0632,OI00757,O00495,2025-10-23,Defective/Damaged,Approved,Partial,3469.92
+R0427,OI03145,O02083,2025-03-28,Late delivery,Approved,Full,2158.13
+R0611,OI07399,O04902,2025-10-20,Quality not as expected,Pending,Partial,1394.27
+R0232,OI02224,O01463,2025-12-31,Missing parts/accessories,Approved,Full,3985.95
+R0045,OI01918,O01273,2025-04-04,Wrong item delivered,Approved,Full,948.35
+R0514,OI05456,O03617,2025-04-10,Defective/Damaged,Approved,Full,3201.68
+R0518,OI04240,O02818,2025-06-10,Changed mind,Approved,Full,643.07
+R0300,OI01382,O00909,2025-06-26,Size/Fit issue,Rejected,Not refunded,0.0
+R0405,OI04965,O03300,2025-08-11,Wrong item delivered,Approved,Pending,0.0
+R0455,OI05720,O03796,2025-11-05,Size/Fit issue,Pending,Pending,0.0
+R0129,OI05767,O03830,2025-07-10,Wrong item delivered,Approved,Full,3139.74
+R0140,OI06712,O04450,2025-07-22,Wrong item delivered,Approved,Full,2039.34
+R0582,OI02989,O01980,2025-10-20,Late delivery,Approved,Full,5043.87
+R0071,OI03046,O02017,2025-03-06,Quality not as expected,Approved,Partial,419.17
+R0217,OI02110,O01396,2025-07-22,Changed mind,Approved,Full,1733.19
+R0634,OI03489,O02311,2025-03-29,Changed mind,Pending,Pending,0.0
+R0311,OI07323,O04857,2025-10-02,Size/Fit issue,Approved,Partial,2706.77
+R0223,OI01410,O00927,2025-03-02,Late delivery,Approved,Partial,2102.26
+R0002,OI00061,O00036,2025-01-19,Defective/Damaged,Approved,Full,1495.99
+R0378,OI03687,O02448,2025-05-21,Quality not as expected,Rejected,Not refunded,0.0
+R0424,OI03197,O02117,2025-01-25,Size/Fit issue,Approved,Full,3711.06
+R0278,OI03457,O02290,2025-05-01,Quality not as expected,Pending,Full,1646.83
+R0351,OI01142,O00743,2025-06-19,Quality not as expected,Approved,Pending,0.0
+R0068,OI01066,O00694,2025-03-30,Size/Fit issue,Approved,Pending,0.0
+R0496,OI00417,O00276,2025-03-01,Defective/Damaged,Approved,Full,596.21
+R0572,OI06549,O04346,2025-03-09,Size/Fit issue,Approved,Full,1149.52
+R0059,OI03119,O02067,2025-06-09,Defective/Damaged,Rejected,Not refunded,0.0
+R0065,OI01667,O01105,2025-10-20,Quality not as expected,Rejected,Not refunded,0.0
+R0254,OI06217,O04129,2025-06-17,Size/Fit issue,Approved,Full,1286.55
+R0286,OI05295,O03508,2025-11-15,Size/Fit issue,Approved,Full,1730.15
+R0264,OI07086,O04694,2025-02-13,Changed mind,Approved,Full,315.81
+R0108,OI06061,O04030,2025-02-15,Changed mind,Rejected,Not refunded,0.0
+R0060,OI05536,O03671,2025-08-22,Wrong item delivered,Approved,Full,940.51
+R0292,OI04502,O02984,2025-02-11,Quality not as expected,Approved,Partial,2264.3
+R0285,OI05882,O03905,2025-01-30,Defective/Damaged,Approved,Pending,0.0
+R0043,OI03535,O02342,2025-07-05,Size/Fit issue,Approved,Full,1142.49
+R0621,OI03504,O02321,2025-03-01,Missing parts/accessories,Approved,Pending,0.0
+R0573,OI06405,O04250,2025-02-15,Quality not as expected,Approved,Full,898.48
+R0086,OI04305,O02860,2025-12-31,Size/Fit issue,Rejected,Not refunded,0.0
+R0239,OI02498,O01645,2025-10-17,Defective/Damaged,Approved,Full,1435.28
+R0052,OI03202,O02121,2025-12-31,Wrong item delivered,Approved,Full,1847.06
+R0323,OI02487,O01639,2025-07-03,Quality not as expected,Rejected,Not refunded,0.0
+R0207,OI02827,O01874,2025-07-21,Quality not as expected,Pending,Full,986.25
+R0152,OI01406,O00924,2025-11-07,Late delivery,Approved,Full,6805.76
+R0392,OI01489,O00983,2025-03-25,Quality not as expected,Pending,Full,469.42
+R0095,OI03875,O02579,2025-04-18,Size/Fit issue,Approved,Pending,350.3
+R0472,OI04297,O02856,2025-11-09,Changed mind,Approved,Pending,0.0
+R0376,OI02848,O01886,2025-04-18,Wrong item delivered,Approved,Full,3734.68
+R0493,OI01840,O01224,2025-05-25,Size/Fit issue,Approved,Partial,960.99
+R0475,OI00326,O00217,2025-08-31,Quality not as expected,Rejected,Not refunded,0.0
+R0189,OI04031,O02687,2025-04-12,Missing parts/accessories,Approved,Full,1140.1
+R0359,OI02004,O01327,2025-05-26,Defective/Damaged,Pending,Full,3196.52
+R0598,OI06129,O04078,2025-12-15,Late delivery,Approved,Full,3756.6
+R0156,OI03706,O02463,2025-09-05,Quality not as expected,Approved,Partial,1265.87
+R0402,OI00213,O00146,2025-04-25,Defective/Damaged,Approved,Full,3710.5
+R0312,OI02316,O01519,2025-08-16,Size/Fit issue,Approved,Full,980.35
+R0076,OI03251,O02150,2025-09-30,Quality not as expected,Approved,Partial,3036.84
+R0022,OI03416,O02260,2025-07-27,Size/Fit issue,Approved,Partial,739.86
+R0345,OI00852,O00558,2025-10-06,Defective/Damaged,Approved,Full,640.59
+R0368,OI04880,O03246,2025-04-27,Changed mind,Rejected,Not refunded,0.0
+R0430,OI02869,O01901,2025-11-11,Changed mind,Pending,Pending,0.0
+R0388,OI05892,O03914,2025-11-25,Late delivery,Approved,Partial,966.75
+R0620,OI02164,O01426,2025-03-12,Late delivery,Pending,Full,2698.07
+R0622,OI07400,O04903,2025-04-29,Changed mind,Approved,Full,4876.4
+R0408,OI01265,O00829,2025-01-25,Wrong item delivered,Rejected,Not refunded,0.0
+R0358,OI01156,O00753,2025-04-05,Missing parts/accessories,Approved,Full,3675.31
+R0399,OI03229,O02136,2025-07-04,Late delivery,Approved,Full,1441.76
+R0253,OI00866,O00567,2025-09-28,Changed mind,Approved,Partial,389.04
+R0589,OI02464,O01623,2025-06-30,Changed mind,Approved,Full,1027.43
+R0157,OI07170,O04754,2025-07-26,Size/Fit issue,Rejected,Not refunded,0.0
+R0504,OI03097,O02050,2025-09-03,Quality not as expected,Approved,Full,1033.2
+R0581,OI02288,O01504,2025-12-22,Quality not as expected,Pending,Full,2226.28
+R0650,OI01158,O00755,2025-05-05,Missing parts/accessories,Approved,Full,1760.62
+R0114,OI07293,O04835,2025-02-02,Changed mind,Approved,Full,2468.0
+R0202,OI03595,O02385,2025-03-05,Defective/Damaged,Approved,Partial,1739.14
+R0272,OI06835,O04527,2025-06-29,Wrong item delivered,Approved,Full,2242.12
+R0609,OI02397,O01577,2025-02-15,Quality not as expected,Approved,Partial,486.82
+R0326,OI04293,O02852,2025-08-01,Defective/Damaged,Approved,Full,2857.19
+R0238,OI07324,O04857,2025-09-27,Defective/Damaged,Approved,Full,4810.32
+R0051,OI00661,O00435,2025-02-25,Changed mind,Approved,Pending,1682.83
+R0167,OI03019,O01998,2025-07-12,Quality not as expected,Approved,Full,4472.02
+R0244,OI00292,O00195,2025-03-09,Missing parts/accessories,Approved,Full,2080.46
+R0422,OI02490,O01641,2025-07-14,Quality not as expected,Approved,Full,316.95
+R0069,OI02890,O01911,2025-02-05,Quality not as expected,Approved,Full,649.67
+R0617,OI00710,O00465,2025-11-13,Size/Fit issue,Pending,Full,3736.8
+R0541,OI06614,O04385,2025-03-09,Changed mind,Approved,Partial,2034.22
+R0126,OI02862,O01896,2025-10-30,Missing parts/accessories,Approved,Full,865.49
+R0027,OI06352,O04221,2025-12-31,Quality not as expected,Approved,Partial,669.61
+R0001,OI06912,O04575,2025-12-09,Quality not as expected,Approved,Full,559.49
+R0102,OI04032,O02688,2025-03-22,Size/Fit issue,Approved,Full,2297.2
+R0389,OI00047,O00028,2025-03-03,Size/Fit issue,Rejected,Not refunded,0.0
+R0020,OI01044,O00679,2025-08-28,Quality not as expected,Approved,Full,1105.52
+R0485,OI06983,O04624,2025-06-26,Size/Fit issue,Approved,Full,751.21
+R0010,OI04907,O03263,2025-02-25,Changed mind,Approved,Full,364.11
+R0415,OI01870,O01242,2025-02-13,Quality not as expected,Pending,Full,3165.63
+R0044,OI01436,O00946,2025-12-01,Size/Fit issue,Approved,Partial,659.15
+R0383,OI03794,O02528,2025-06-13,Size/Fit issue,Approved,Partial,1537.98
+R0226,OI05237,O03474,2025-10-17,Size/Fit issue,Approved,Full,2721.36
+R0380,OI02708,O01787,2025-03-02,Size/Fit issue,Approved,Full,951.6
+R0454,OI04334,O02878,2025-04-27,Quality not as expected,Approved,Full,529.27
+R0039,OI00537,O00354,2025-03-07,Changed mind,Approved,Full,4746.64
+R0418,OI03263,O02157,2025-07-22,Defective/Damaged,Approved,Full,1344.59
+R0566,OI07444,O04934,2025-05-22,Wrong item delivered,Approved,Full,779.07
+R0151,OI04738,O03156,2025-03-29,Wrong item delivered,Approved,Full,881.52
+R0092,OI04306,O02860,2025-12-31,Changed mind,Approved,Full,1765.27
+R0171,OI03644,O02415,2025-10-24,Changed mind,Approved,Full,2026.65
+R0064,OI07247,O04806,2025-05-24,Missing parts/accessories,Pending,Full,299.27
+R0050,OI07109,O04708,2025-10-17,Size/Fit issue,Approved,Full,1487.26
+R0161,OI05319,O03525,2025-11-24,Defective/Damaged,Approved,Partial,2732.02
+R0155,OI04776,O03178,2025-08-02,Missing parts/accessories,Approved,Full,2252.28
+R0565,OI00955,O00622,2025-12-19,Quality not as expected,Approved,Pending,0.0
+R0355,OI00437,O00288,2025-02-08,Missing parts/accessories,Approved,Full,14107.02
+R0025,OI05392,O03574,2025-11-01,Late delivery,Pending,Full,2445.68
+R0188,OI04778,O03180,2025-02-05,Missing parts/accessories,Approved,Pending,0.0
+R0016,OI01574,O01042,2025-12-27,Quality not as expected,Approved,Full,1288.7
+R0280,OI01468,O00967,2025-04-30,Quality not as expected,Approved,Full,3919.48
+R0210,OI03629,O02406,2025-10-26,Quality not as expected,Approved,Full,1500.37
+R0453,OI07339,O04866,2025-07-04,Wrong item delivered,Approved,Full,687.79
+R0273,OI01900,O01262,2025-06-26,Quality not as expected,Approved,Partial,1217.07
+R0489,OI06821,O04516,2025-03-01,Size/Fit issue,Approved,Full,2740.39
+R0236,OI01243,O00815,2025-04-05,Size/Fit issue,Approved,Full,872.92
+R0369,OI05505,O03652,2025-08-21,Quality not as expected,Pending,Partial,2215.14
+R0271,OI02079,O01377,2025-09-16,Late delivery,Approved,Full,3714.45
+R0185,OI05429,O03599,2025-12-17,Late delivery,Approved,Full,4942.68
+R0562,OI03885,O02586,2025-09-05,Changed mind,Approved,Full,1134.83
+R0191,OI05219,O03462,2025-07-19,Late delivery,Approved,Partial,1813.3
+R0133,OI05990,O03981,2025-12-30,Defective/Damaged,Approved,Full,636.47
+R0328,OI02271,O01495,2025-10-14,Wrong item delivered,Approved,Full,1188.05
+R0421,OI01201,O00786,2025-11-05,Size/Fit issue,Approved,Full,1543.09
+R0055,OI00930,O00607,2025-10-15,Size/Fit issue,Pending,Pending,0.0
+R0038,OI04487,O02975,2025-11-13,Quality not as expected,Approved,Partial,2929.97
+R0538,OI02217,O01459,2025-07-09,Changed mind,Approved,Partial,499.97
+R0301,OI03688,O02449,2025-12-31,Wrong item delivered,Approved,Partial,714.96
+R0331,OI04810,O03199,2025-04-25,Defective/Damaged,Approved,Full,2663.69
+R0458,OI04829,O03215,2025-01-25,Wrong item delivered,Approved,Full,1120.58
+R0528,OI03312,O02186,2025-03-10,Size/Fit issue,Approved,Full,5269.62
+R0258,OI02034,O01345,2025-07-01,Quality not as expected,Approved,Full,754.45
+R0363,OI04583,O03048,2025-11-06,Quality not as expected,Approved,Full,2364.7
+R0384,OI05364,O03554,2025-12-13,Quality not as expected,Approved,Full,2412.95
+R0170,OI01867,O01240,2025-05-09,Size/Fit issue,Approved,Full,1527.13
+R0269,OI04550,O03022,2025-09-22,Size/Fit issue,Approved,Full,1095.75
+R0077,OI06645,O04407,2025-07-10,Quality not as expected,Approved,Partial,357.28
+R0549,OI04820,O03207,2025-06-28,Quality not as expected,Approved,Full,539.85
+R0335,OI06552,O04348,2025-09-09,Wrong item delivered,Approved,Partial,2235.02
+R0128,OI00541,O00356,2025-11-09,Quality not as expected,Rejected,Not refunded,0.0
+R0403,OI00385,O00255,2025-08-29,Size/Fit issue,Pending,Full,1853.81
+R0197,OI01485,O00980,2025-03-04,Quality not as expected,Approved,Full,4119.46
+R0115,OI00673,O00441,2025-03-04,Changed mind,Approved,Partial,973.42
+R0087,OI07198,O04773,2025-08-10,Size/Fit issue,Approved,Full,2728.87
+R0249,OI05770,O03832,2025-11-02,Late delivery,Approved,Pending,0.0
+R0259,OI01221,O00799,2025-03-27,Defective/Damaged,Approved,Partial,437.46
+R0184,OI01385,O00911,2025-07-30,Size/Fit issue,Approved,Full,882.49
+R0136,OI03410,O02255,2025-01-28,Size/Fit issue,Rejected,Not refunded,0.0
+R0111,OI05081,O03376,2025-09-09,Quality not as expected,Approved,Full,1858.87
+R0346,OI01813,O01204,2025-11-13,Size/Fit issue,Rejected,Not refunded,0.0
+R0381,OI07215,O04783,2025-08-12,Size/Fit issue,Approved,Partial,377.18
+R0193,OI04521,O02999,2025-04-09,Defective/Damaged,Approved,Partial,1827.27
+R0257,OI02214,O01457,2025-02-18,Defective/Damaged,Approved,Partial,857.37
+R0322,OI07155,O04741,2025-09-04,Size/Fit issue,Pending,Full,4647.55
+R0501,OI04660,O03104,2025-10-07,Quality not as expected,Approved,Partial,1590.04
+R0105,OI06646,O04408,2025-12-18,Late delivery,Approved,Full,3103.08
+R0113,OI03200,O02119,2025-06-25,Size/Fit issue,Rejected,Not refunded,0.0
+R0320,OI00095,O00059,2025-12-31,Size/Fit issue,Rejected,Not refunded,0.0
+R0426,OI05971,O03966,2025-07-29,Quality not as expected,Approved,Full,2596.07
+R0544,OI04870,O03239,2025-05-17,Size/Fit issue,Rejected,Not refunded,0.0
+R0560,OI04120,O02746,2025-04-27,Changed mind,Rejected,Not refunded,0.0
+R0417,OI06454,O04285,2025-08-12,Changed mind,Approved,Full,568.75
+R0299,OI06407,O04252,2025-04-02,Size/Fit issue,Rejected,Not refunded,0.0
+R0224,OI07345,O04869,2025-01-29,Quality not as expected,Rejected,Not refunded,0.0
+R0158,OI00923,O00602,2025-09-10,Defective/Damaged,Approved,Full,2648.7
+R0112,OI05189,O03444,2025-11-26,Defective/Damaged,Approved,Full,4829.88
+R0237,OI00885,O00578,2025-06-23,Quality not as expected,Approved,Partial,627.62
+R0125,OI07016,O04648,2025-09-25,Quality not as expected,Approved,Partial,912.06
+R0365,OI05416,O03590,2025-08-01,Size/Fit issue,Approved,Full,898.53
+R0047,OI04235,O02815,2025-10-19,Missing parts/accessories,Rejected,Not refunded,0.0
+R0477,OI03245,O02145,2025-12-23,Quality not as expected,Approved,Full,3864.54
+R0046,OI02905,O01923,2025-08-12,Quality not as expected,Approved,Partial,1546.86
+R0386,OI01114,O00724,2025-06-17,Size/Fit issue,Approved,Full,1029.52
+R0464,OI06906,O04571,2025-02-25,Changed mind,Approved,Full,1230.72
+R0362,OI00910,O00593,2025-11-01,Missing parts/accessories,Approved,Partial,1658.42
+R0452,OI01347,O00885,2025-03-24,Quality not as expected,Approved,Full,728.1
+R0163,OI06959,O04607,2025-01-12,Size/Fit issue,Approved,Pending,0.0
+R0154,OI02651,O01748,2025-02-14,Missing parts/accessories,Approved,Full,2094.19
+R0510,OI02831,O01876,2025-07-06,Quality not as expected,Approved,Full,1953.73
+R0439,OI06505,O04316,2025-02-02,Missing parts/accessories,Approved,Full,3462.88
+R0148,OI07356,O04875,2025-03-08,Quality not as expected,Approved,Full,4062.01
+R0218,OI04789,O03188,2025-05-05,Missing parts/accessories,Approved,Full,3594.38
+R0313,OI01110,O00723,2025-01-19,Size/Fit issue,Rejected,Not refunded,0.0
+R0635,OI03850,O02563,2025-08-22,Missing parts/accessories,Approved,Partial,4304.66
+R0329,OI00858,O00562,2025-08-11,Defective/Damaged,Approved,Full,1093.7
+R0515,OI05093,O03384,2025-03-18,Defective/Damaged,Approved,Partial,1700.59
+R0559,OI06293,O04181,2025-03-26,Late delivery,Rejected,Not refunded,0.0
+R0457,OI00549,O00361,2025-09-30,Quality not as expected,Approved,Full,1857.46
+R0124,OI03653,O02424,2025-06-06,Missing parts/accessories,Approved,Partial,3180.68
+R0645,OI05933,O03940,2025-08-01,Size/Fit issue,Approved,Full,1191.96
+R0279,OI01772,O01176,2025-08-24,Late delivery,Approved,Pending,0.0
+R0247,OI05290,O03504,2025-09-23,Wrong item delivered,Approved,Full,2710.74
+R0583,OI02540,O01674,2025-05-22,Late delivery,Approved,Full,1756.49
+R0627,OI02535,O01672,2025-12-25,Size/Fit issue,Approved,Full,3117.95
+R0196,OI06364,O04227,2025-07-18,Late delivery,Approved,Full,9298.74
+R0371,OI03578,O02374,2025-07-07,Defective/Damaged,Approved,Full,1330.27
+R0298,OI01172,O00766,2025-02-18,Quality not as expected,Approved,Full,1564.79
+R0327,OI01389,O00915,2025-06-05,Missing parts/accessories,Approved,Pending,1049.46
+R0569,OI05826,O03867,2025-02-14,Missing parts/accessories,Approved,Full,306.62
+R0616,OI01632,O01081,2025-06-03,Changed mind,Pending,Pending,0.0
+R0586,OI02522,O01663,2025-03-03,Quality not as expected,Pending,Full,1154.95
+R0498,OI05088,O03381,2025-06-04,Size/Fit issue,Approved,Full,1280.92
+R0649,OI05078,O03375,2025-03-24,Defective/Damaged,Approved,Full,3764.9
+R0302,OI06184,O04109,2025-08-28,Changed mind,Approved,Full,3118.62
+R0377,OI01912,O01270,2025-12-31,Changed mind,Approved,Partial,551.39
+R0225,OI03210,O02124,2025-06-20,Changed mind,Rejected,Not refunded,0.0
+R0295,OI00472,O00309,2025-02-07,Size/Fit issue,Rejected,Not refunded,0.0
+R0428,OI06455,O04286,2025-08-22,Size/Fit issue,Approved,Full,2643.29
+R0231,OI05372,O03560,2025-08-29,Wrong item delivered,Approved,Full,1470.78
+R0593,OI07112,O04711,2025-02-03,Size/Fit issue,Approved,Full,2372.38
+R0183,OI04431,O02941,2025-05-12,Size/Fit issue,Approved,Full,2678.41
+R0035,OI03518,O02329,2025-09-10,Defective/Damaged,Pending,Full,1151.67
+R0081,OI06938,O04594,2025-06-27,Size/Fit issue,Rejected,Not refunded,0.0
+R0310,OI06051,O04022,2025-09-06,Late delivery,Approved,Partial,490.98
+R0199,OI01974,O01309,2025-10-18,Quality not as expected,Approved,Full,1085.74
+R0623,OI06745,O04469,2025-03-31,Changed mind,Approved,Full,758.9
+R0513,OI01995,O01322,2025-11-11,Wrong item delivered,Approved,Full,1129.66
+R0555,OI00718,O00471,2025-11-03,Quality not as expected,Approved,Pending,0.0
+R0117,OI03882,O02583,2025-10-15,Quality not as expected,Approved,Partial,789.18
+R0618,OI05399,O03581,2025-05-08,Changed mind,Pending,Full,3353.64
+R0601,OI05543,O03675,2025-04-05,Defective/Damaged,Approved,Partial,1262.2
+R0490,OI05660,O03755,2025-05-21,Changed mind,Approved,Full,1209.68
+R0491,OI05910,O03924,2025-04-04,Size/Fit issue,Approved,Full,2677.54
+R0241,OI05504,O03652,2025-08-27,Size/Fit issue,Approved,Full,2190.67
+R0517,OI03715,O02468,2025-04-03,Size/Fit issue,Pending,Full,1207.64
+R0012,OI02870,O01901,2025-11-03,Size/Fit issue,Approved,Full,1519.42
+R0194,OI00589,O00387,2025-09-04,Wrong item delivered,Approved,Full,2070.41
+R0631,OI00756,O00494,2025-09-02,Late delivery,Approved,Full,8889.48
+R0119,OI02622,O01729,2025-09-30,Size/Fit issue,Approved,Full,774.95
+R0144,OI02925,O01937,2025-05-04,Size/Fit issue,Approved,Partial,687.54
+R0531,OI07375,O04887,2025-07-16,Defective/Damaged,Approved,Full,4598.96
+R0595,OI04465,O02962,2025-05-12,Size/Fit issue,Approved,Full,969.43
+R0574,OI03059,O02026,2025-04-06,Changed mind,Approved,Full,3416.02
+R0325,OI00663,O00436,2025-03-03,Changed mind,Rejected,Not refunded,0.0
+R0639,OI04989,O03315,2025-10-10,Defective/Damaged,Rejected,Not refunded,0.0
+R0563,OI02547,O01679,2025-04-08,Late delivery,Approved,Partial,1119.74
+R0004,OI01467,O00966,2025-03-26,Missing parts/accessories,Approved,Partial,1694.47
+R0282,OI04962,O03299,2025-06-08,Size/Fit issue,Approved,Full,2476.97
+R0288,OI05710,O03790,2025-05-03,Quality not as expected,Pending,Pending,0.0
+R0332,OI07263,O04816,2025-01-28,Size/Fit issue,Approved,Partial,1233.9
+R0367,OI05538,O03672,2025-06-29,Late delivery,Approved,Full,1740.26
+R0398,OI07056,O04675,2025-07-04,Missing parts/accessories,Pending,Partial,786.87
+R0612,OI05841,O03878,2025-04-19,Size/Fit issue,Approved,Full,3324.72
+R0160,OI06877,O04552,2025-03-05,Changed mind,Approved,Full,2697.14
+R0308,OI06119,O04071,2025-10-17,Changed mind,Rejected,Not refunded,0.0
+R0640,OI07384,O04893,2025-04-18,Size/Fit issue,Pending,Pending,0.0
+R0461,OI02251,O01480,2025-07-07,Wrong item delivered,Approved,Full,982.28
+R0243,OI04256,O02829,2025-01-21,Changed mind,Approved,Full,1259.53
+R0370,OI07203,O04775,2025-08-04,Quality not as expected,Approved,Partial,1142.65
+R0141,OI03656,O02426,2025-08-03,Quality not as expected,Approved,Full,1084.22
+R0333,OI02350,O01545,2025-03-18,Wrong item delivered,Approved,Full,9721.14
+R0256,OI04658,O03102,2025-12-17,Wrong item delivered,Pending,Full,1654.56
+R0356,OI01174,O00767,2025-09-24,Quality not as expected,Approved,Full,1775.91
+R0174,OI01510,O00998,2025-11-25,Missing parts/accessories,Pending,Pending,0.0
+R0305,OI02255,O01482,2025-01-25,Size/Fit issue,Approved,Full,4661.37
+R0588,OI02773,O01833,2025-04-20,Missing parts/accessories,Approved,Full,370.83
+R0379,OI04597,O03059,2025-10-06,Size/Fit issue,Approved,Full,1291.12
+R0644,OI02790,O01847,2025-08-13,Missing parts/accessories,Approved,Full,3340.83
+R0438,OI00362,O00241,2025-06-21,Quality not as expected,Approved,Full,381.61
+R0100,OI01421,O00937,2025-09-10,Missing parts/accessories,Approved,Full,2693.41
+R0030,OI00884,O00577,2025-06-28,Defective/Damaged,Approved,Full,2920.39
+R0625,OI00325,O00216,2025-11-22,Quality not as expected,Approved,Full,2433.21
+R0629,OI02659,O01752,2025-10-05,Missing parts/accessories,Rejected,Not refunded,0.0
+R0037,OI01674,O01109,2025-07-24,Changed mind,Approved,Full,920.57
+R0459,OI07188,O04766,2025-02-13,Changed mind,Pending,Full,1151.2
+R0338,OI02423,O01594,2025-04-07,Changed mind,Approved,Full,2693.6
+R0348,OI01030,O00672,2025-10-04,Missing parts/accessories,Approved,Full,3834.55
+R0216,OI03859,O02567,2025-11-25,Defective/Damaged,Approved,Full,2517.02
+R0529,OI02489,O01640,2025-07-13,Changed mind,Approved,Full,974.84
+R0535,OI04623,O03079,2025-04-27,Changed mind,Pending,Full,3392.18
+R0123,OI06859,O04543,2025-05-26,Missing parts/accessories,Approved,Full,3077.18
+R0235,OI04966,O03301,2025-09-01,Wrong item delivered,Approved,Full,2941.75
+R0080,OI01976,O01311,2025-07-17,Size/Fit issue,Approved,Full,1473.39
+R0431,OI06220,O04130,2025-01-22,Size/Fit issue,Approved,Full,2210.49
+R0540,OI03224,O02133,2025-01-29,Size/Fit issue,Approved,Full,1404.62
+R0106,OI01058,O00689,2025-07-02,Defective/Damaged,Approved,Partial,2538.37
+R0093,OI04113,O02742,2025-04-18,Size/Fit issue,Pending,Partial,914.12
+R0600,OI02342,O01538,2025-03-04,Size/Fit issue,Approved,Pending,0.0
+R0343,OI04534,O03011,2025-04-27,Size/Fit issue,Approved,Full,9923.61
+R0469,OI06595,O04375,2025-09-28,Size/Fit issue,Approved,Full,1398.88
+R0233,OI04325,O02872,2025-03-09,Late delivery,Approved,Full,3398.96
+R0195,OI01979,O01312,2025-04-30,Late delivery,Pending,Full,10785.91
+R0497,OI06026,O04004,2025-10-11,Late delivery,Approved,Partial,5224.42
+R0097,OI06596,O04375,2025-10-04,Size/Fit issue,Pending,Partial,360.0
+R0017,OI00904,O00588,2025-09-14,Size/Fit issue,Approved,Partial,1457.91
+R0289,OI01550,O01025,2025-02-12,Size/Fit issue,Rejected,Pending,0.0
+R0013,OI05587,O03705,2025-07-25,Size/Fit issue,Rejected,Not refunded,0.0
+R0015,OI05200,O03451,2025-05-14,Quality not as expected,Approved,Partial,325.09
+R0467,OI05593,O03708,2025-10-13,Changed mind,Approved,Full,1773.49
+R0344,OI00760,O00496,2025-01-20,Quality not as expected,Rejected,Not refunded,0.0
+R0303,OI01539,O01016,2025-10-29,Missing parts/accessories,Approved,Partial,1648.68
+R0089,OI04160,O02774,2025-05-14,Quality not as expected,Approved,Pending,0.0
+R0031,OI03879,O02581,2025-12-06,Size/Fit issue,Approved,Full,1254.21
+R0337,OI03844,O02559,2025-04-03,Size/Fit issue,Rejected,Not refunded,0.0
+R0375,OI06396,O04245,2025-01-26,Size/Fit issue,Approved,Partial,831.15
+R0120,OI07045,O04667,2025-05-03,Late delivery,Approved,Full,2021.1
+R0265,OI02856,O01892,2025-07-15,Changed mind,Approved,Partial,1225.25
+R0066,OI02018,O01336,2025-07-22,Defective/Damaged,Approved,Full,6779.12
+R0548,OI05362,O03553,2025-12-31,Late delivery,Approved,Full,2580.26
+R0410,OI04654,O03100,2025-10-14,Quality not as expected,Approved,Full,4016.94
+R0175,OI02974,O01971,2025-03-29,Defective/Damaged,Approved,Partial,562.0
+R0567,OI06377,O04235,2025-09-15,Quality not as expected,Approved,Partial,1857.71
+R0385,OI00638,O00420,2025-07-21,Size/Fit issue,Approved,Full,3046.28
+R0330,OI05721,O03796,2025-10-29,Defective/Damaged,Approved,Full,1994.52
+R0506,OI05343,O03542,2025-03-16,Missing parts/accessories,Pending,Pending,0.0
+R0101,OI03365,O02225,2025-01-08,Wrong item delivered,Approved,Full,4260.41
+R0432,OI00440,O00289,2025-07-11,Quality not as expected,Approved,Full,2032.06
+R0229,OI03351,O02215,2025-10-12,Defective/Damaged,Approved,Pending,0.0
+R0587,OI06903,O04570,2025-12-31,Changed mind,Approved,Partial,267.51
+R0437,OI03123,O02071,2025-11-02,Quality not as expected,Approved,Full,3537.63
+R0082,OI05929,O03937,2025-06-03,Quality not as expected,Rejected,Not refunded,0.0
+R0492,OI03780,O02516,2025-03-02,Changed mind,Approved,Full,1759.88
+R0276,OI06268,O04163,2025-11-20,Late delivery,Approved,Partial,1237.46
+R0642,OI01351,O00889,2025-12-22,Missing parts/accessories,Approved,Full,893.12
+R0530,OI03608,O02391,2025-08-06,Size/Fit issue,Approved,Full,3104.6
+R0314,OI05522,O03664,2025-11-09,Quality not as expected,Approved,Pending,0.0
+R0527,OI01226,O00801,2025-04-15,Size/Fit issue,Approved,Full,1465.54
+R0578,OI06086,O04047,2025-03-04,Missing parts/accessories,Approved,Partial,1536.89
+R0334,OI04944,O03287,2025-07-26,Late delivery,Approved,Full,1983.7

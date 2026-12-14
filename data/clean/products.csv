@@ -1,0 +1,121 @@
+product_id,product_name,category,brand,unit_price
+P091,ActivePro Sports Model 11,Sports & Fitness,ActivePro,3734.47
+P041,HomeNest Home Model 01,Home & Kitchen,CozyLiving,788.09
+P069,GlowLab Beauty Model 09,Beauty & Personal Care,GlowLab,839.36
+P109,UrbanSole Footwear Model 09,Footwear,StepUp,2157.17
+P067,GlowLab Beauty Model 07,Beauty & Personal Care,GlowLab,416.81
+P110,StepUp Footwear Model 10,Footwear,UrbanSole,848.09
+P102,StepUp Footwear Model 02,Footwear,UrbanSole,2567.32
+P046,KitchenPro Home Model 06,Home & Kitchen,CozyLiving,3130.32
+P090,ActivePro Sports Model 10,Sports & Fitness,ActivePro,1763.3
+P059,HomeNest Home Model 19,Home & Kitchen,CozyLiving,1854.17
+P036,ModaWear Fashion Model 16,Fashion,ModaWear,1115.57
+P056,KitchenPro Home Model 16,Home & Kitchen,KitchenPro,656.98
+P033,TrendLine Fashion Model 13,Fashion,UrbanVogue,2689.92
+P074,HerbalCare Beauty Model 14,Beauty & Personal Care,HerbalCare,437.16
+P011,VoltEdge Electronics Model 11,Electronics,VoltEdge,3791.56
+P087,FitCore Sports Model 07,Sports & Fitness,FitCore,3887.39
+P035,TrendLine Fashion Model 15,Fashion,UrbanVogue,1646.13
+P058,HomeNest Home Model 18,Home & Kitchen,CozyLiving,3329.24
+P114,UrbanSole Footwear Model 14,Footwear,UrbanSole,1627.56
+P023,TrendLine Fashion Model 03,Fashion,UrbanVogue,905.64
+P012,VoltEdge Electronics Model 12,Electronics,NovaTech,1620.92
+P119,UrbanSole Footwear Model 19,Footwear,RunLite,2655.42
+P022,ModaWear Fashion Model 02,Fashion,TrendLine,1193.93
+P026,ModaWear Fashion Model 06,Fashion,UrbanVogue,926.85
+P052,HomeNest Home Model 12,Home & Kitchen,HomeNest,1923.52
+P031,TrendLine Fashion Model 11,Fashion,TrendLine,2553.51
+P049,KitchenPro Home Model 09,Home & Kitchen,CozyLiving,3101.73
+P029,ModaWear Fashion Model 09,Fashion,TrendLine,1891.37
+P018,VoltEdge Electronics Model 18,Electronics,PixelPro,4540.81
+P104,RunLite Footwear Model 04,Footwear,RunLite,2520.77
+P064,HerbalCare Beauty Model 04,Beauty & Personal Care,PureSkin,1440.76
+P007,NovaTech Electronics Model 07,Electronics,PixelPro,1105.14
+P017,PixelPro Electronics Model 17,Electronics,PixelPro,3207.16
+P115,UrbanSole Footwear Model 15,Footwear,RunLite,625.6
+P088,ActivePro Sports Model 08,Sports & Fitness,FitCore,1862.09
+P030,UrbanVogue Fashion Model 10,Fashion,UrbanVogue,2606.13
+P025,ModaWear Fashion Model 05,Fashion,ModaWear,2119.09
+P073,GlowLab Beauty Model 13,Beauty & Personal Care,HerbalCare,839.36
+P111,RunLite Footwear Model 11,Footwear,StepUp,1500.68
+P096,FitCore Sports Model 16,Sports & Fitness,FitCore,3091.71
+P009,PixelPro Electronics Model 09,Electronics,VoltEdge,1880.76
+P071,GlowLab Beauty Model 11,Beauty & Personal Care,PureSkin,611.1
+P010,NovaTech Electronics Model 10,Electronics,NovaTech,4236.72
+P108,StepUp Footwear Model 08,Footwear,StepUp,1674.0
+P045,HomeNest Home Model 05,Home & Kitchen,CozyLiving,2475.91
+P016,VoltEdge Electronics Model 16,Electronics,NovaTech,3143.91
+P118,RunLite Footwear Model 18,Footwear,RunLite,2479.96
+P080,HerbalCare Beauty Model 20,Beauty & Personal Care,PureSkin,308.1
+P076,GlowLab Beauty Model 16,Beauty & Personal Care,HerbalCare,541.74
+P027,TrendLine Fashion Model 07,Fashion,TrendLine,907.51
+P081,FitCore Sports Model 01,Sports & Fitness,FitCore,3281.13
+P066,HerbalCare Beauty Model 06,Beauty & Personal Care,PureSkin,871.16
+P093,ActivePro Sports Model 13,Sports & Fitness,FitCore,2064.46
+P019,NovaTech Electronics Model 19,Electronics,NovaTech,1768.15
+P055,KitchenPro Home Model 15,Home & Kitchen,HomeNest,2215.62
+P048,HomeNest Home Model 08,Home & Kitchen,CozyLiving,805.1
+P024,ModaWear Fashion Model 04,Fashion,ModaWear,2174.44
+P084,FitCore Sports Model 04,Sports & Fitness,ActivePro,2064.46
+P065,HerbalCare Beauty Model 05,Beauty & Personal Care,HerbalCare,917.19
+P044,CozyLiving Home Model 04,Home & Kitchen,HomeNest,1103.53
+P051,KitchenPro Home Model 11,Home & Kitchen,CozyLiving,3084.66
+P112,RunLite Footwear Model 12,Footwear,RunLite,3588.52
+P028,ModaWear Fashion Model 08,Fashion,ModaWear,1732.79
+P079,HerbalCare Beauty Model 19,Beauty & Personal Care,GlowLab,1411.06
+P083,FitCore Sports Model 03,Sports & Fitness,ActivePro,903.66
+P061,HerbalCare Beauty Model 01,Beauty & Personal Care,GlowLab,1054.51
+P040,UrbanVogue Fashion Model 20,Fashion,UrbanVogue,1732.79
+P068,HerbalCare Beauty Model 08,Beauty & Personal Care,HerbalCare,807.55
+P001,NovaTech Electronics Model 01,Electronics,PixelPro,3556.71
+P034,TrendLine Fashion Model 14,Fashion,ModaWear,2137.6
+P062,HerbalCare Beauty Model 02,Beauty & Personal Care,PureSkin,676.1
+P092,SportX Sports Model 12,Sports & Fitness,SportX,1921.83
+P094,FitCore Sports Model 14,Sports & Fitness,FitCore,1082.63
+P072,GlowLab Beauty Model 12,Beauty & Personal Care,PureSkin,326.54
+P020,VoltEdge Electronics Model 20,Electronics,NovaTech,3644.05
+P057,HomeNest Home Model 17,Home & Kitchen,CozyLiving,1065.25
+P097,SportX Sports Model 17,Sports & Fitness,SportX,2502.04
+P120,UrbanSole Footwear Model 20,Footwear,RunLite,1291.23
+P106,RunLite Footwear Model 06,Footwear,StepUp,1410.53
+P013,NovaTech Electronics Model 13,Electronics,VoltEdge,1369.98
+P077,PureSkin Beauty Model 17,Beauty & Personal Care,PureSkin,974.89
+P099,FitCore Sports Model 19,Sports & Fitness,SportX,3463.83
+P006,PixelPro Electronics Model 06,Electronics,PixelPro,1873.55
+P047,KitchenPro Home Model 07,Home & Kitchen,KitchenPro,1387.56
+P085,SportX Sports Model 05,Sports & Fitness,FitCore,3307.88
+P050,CozyLiving Home Model 10,Home & Kitchen,HomeNest,2737.28
+P107,RunLite Footwear Model 07,Footwear,RunLite,2882.75
+P060,HomeNest Home Model 20,Home & Kitchen,CozyLiving,2749.67
+P021,UrbanVogue Fashion Model 01,Fashion,TrendLine,2637.29
+P082,SportX Sports Model 02,Sports & Fitness,ActivePro,1088.72
+P054,CozyLiving Home Model 14,Home & Kitchen,HomeNest,3350.2
+P105,UrbanSole Footwear Model 05,Footwear,RunLite,1293.48
+P032,UrbanVogue Fashion Model 12,Fashion,ModaWear,1168.35
+P008,PixelPro Electronics Model 08,Electronics,VoltEdge,3598.54
+P098,SportX Sports Model 18,Sports & Fitness,FitCore,965.76
+P053,HomeNest Home Model 13,Home & Kitchen,CozyLiving,1495.52
+P002,NovaTech Electronics Model 02,Electronics,NovaTech,2099.12
+P116,StepUp Footwear Model 16,Footwear,StepUp,3766.97
+P075,PureSkin Beauty Model 15,Beauty & Personal Care,PureSkin,1049.81
+P043,KitchenPro Home Model 03,Home & Kitchen,CozyLiving,1520.18
+P014,PixelPro Electronics Model 14,Electronics,VoltEdge,4388.98
+P101,UrbanSole Footwear Model 01,Footwear,StepUp,1006.61
+P113,UrbanSole Footwear Model 13,Footwear,UrbanSole,1135.34
+P089,FitCore Sports Model 09,Sports & Fitness,FitCore,3511.74
+P095,SportX Sports Model 15,Sports & Fitness,FitCore,2484.05
+P103,UrbanSole Footwear Model 03,Footwear,UrbanSole,877.74
+P005,NovaTech Electronics Model 05,Electronics,NovaTech,2686.69
+P042,HomeNest Home Model 02,Home & Kitchen,KitchenPro,1649.91
+P004,NovaTech Electronics Model 04,Electronics,PixelPro,4567.72
+P037,ModaWear Fashion Model 17,Fashion,TrendLine,1155.85
+P078,HerbalCare Beauty Model 18,Beauty & Personal Care,GlowLab,1039.64
+P063,HerbalCare Beauty Model 03,Beauty & Personal Care,HerbalCare,1934.85
+P100,FitCore Sports Model 20,Sports & Fitness,ActivePro,643.66
+P039,UrbanVogue Fashion Model 19,Fashion,ModaWear,1047.3
+P086,SportX Sports Model 06,Sports & Fitness,FitCore,581.12
+P038,TrendLine Fashion Model 18,Fashion,TrendLine,2743.56
+P003,PixelPro Electronics Model 03,Electronics,PixelPro,3944.88
+P117,StepUp Footwear Model 17,Footwear,UrbanSole,1498.18
+P070,HerbalCare Beauty Model 10,Beauty & Personal Care,GlowLab,326.79
+P015,PixelPro Electronics Model 15,Electronics,VoltEdge,3207.16

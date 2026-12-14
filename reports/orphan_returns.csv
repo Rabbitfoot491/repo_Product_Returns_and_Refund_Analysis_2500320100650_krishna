@@ -1,0 +1,16 @@
+return_id,order_item_id,order_id,return_date,return_reason,return_status,refund_status,refund_amount
+RX013,OI90013,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX005,OI90005,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX012,OI90012,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX011,OI90011,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX015,OI90015,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX008,OI90008,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX009,OI90009,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX003,OI90003,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX007,OI90007,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX001,OI90001,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX010,OI90010,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX014,OI90014,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX004,OI90004,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX002,OI90002,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
+RX006,OI90006,O99999,2025-06-15,Defective/Damaged,Approved,Full,999.99
