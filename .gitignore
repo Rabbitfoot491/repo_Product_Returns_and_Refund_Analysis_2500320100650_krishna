@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-returns/
+.ipynb_checkpoints/
+.streamlit/
+data/returns.db
+*.pbix
+.DS_Store
